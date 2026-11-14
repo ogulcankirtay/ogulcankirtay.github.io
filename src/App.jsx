@@ -9,7 +9,7 @@ const nav = [
   { id: 'contact', label: 'Contact' },
 ]
 
-const roles = ['backend systems', 'REST APIs', 'microservices', 'banking apps', 'secure auth flows']
+const roles = ['websites', 'web applications', 'mobile apps', 'backend & APIs', 'SaaS platforms', 'admin panels']
 
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
