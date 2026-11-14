@@ -405,7 +405,7 @@ function Hero() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal-500 opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-teal-600 dark:bg-teal-400" />
           </span>
-          {profile.title} at Quick Order
+          {profile.title}
         </p>
 
         <h1
