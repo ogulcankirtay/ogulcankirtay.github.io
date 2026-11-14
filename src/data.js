@@ -9,7 +9,7 @@ export const profile = {
   github: 'https://github.com/ogulcankirtay',
   cv: '/Ogulcan-Kirtay-CV.pdf',
   tagline:
-    'I build secure, reliable backend systems with Java and Spring Boot — shaped by two years of shipping digital banking apps.',
+    'Software engineer focused on secure, reliable Java & Spring Boot services — shaped by two years of shipping digital banking apps.',
   about: [
     'Software engineer with a background in banking technology. At Veripark I worked on high-scale mobile banking apps for Alternatif Bank, Ziraat Azerbaijan and Akbank Germany — secure login flows, biometric authentication, money transfers, FX trading and accessibility.',
     'Today at Quick Order I own backend work end to end: Spring Boot microservices, JWT-based auth, SaaS subscription management, high-volume imports, Liquibase migrations and integrations with hardware like digital scales and label printers.',
