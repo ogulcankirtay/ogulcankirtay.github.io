@@ -55,6 +55,24 @@ export const experience = [
 
 export const projects = [
   {
+    name: 'Vigil',
+    org: 'Open source · personal project',
+    period: '2026',
+    description:
+      'Uptime monitoring with public status pages: HTTP, TCP and heartbeat checks, incidents, e-mail and webhook alerts, and a live dashboard. Safe to run on several instances (SKIP LOCKED claims with leases), and alerts go through a transactional outbox so none is lost or sent twice.',
+    tags: ['Spring Boot 4', 'Java 25', 'PostgreSQL', 'SSE', 'React', 'Testcontainers'],
+    link: 'https://github.com/ogulcankirtay/vigil',
+  },
+  {
+    name: 'Slotly',
+    org: 'Open source · personal project',
+    period: '2026',
+    description:
+      'Online appointment booking for small businesses: a shareable booking page, self-service cancel and reschedule, reminders, staff calendars and insights. A PostgreSQL exclusion constraint makes double booking impossible, even under concurrent requests.',
+    tags: ['Spring Boot 4', 'Java 25', 'PostgreSQL', 'React', 'Docker', 'Testcontainers'],
+    link: 'https://github.com/ogulcankirtay/slotly',
+  },
+  {
     name: 'Alternatif Bank Mobile',
     org: 'Veripark',
     period: '2023 — 2024',
